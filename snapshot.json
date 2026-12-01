@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:21:07.787Z",
+ "generatedAt": "2026-12-01T12:29:57.797Z",
  "asOf": "2026-12-01",
  "today": "2026-12-01",
  "investorStats": {
@@ -132,7 +132,7 @@
    }
   ]
  },
- "kindFetchedAt": "2026-12-01T11:21:06.172Z",
+ "kindFetchedAt": "2026-12-01T12:29:56.311Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -3275,8 +3275,8 @@
     },
     {
      "date": "2026-12-01",
-     "rate": 1327.7,
-     "change": 0.7
+     "rate": 1327.5,
+     "change": 0.5
     }
    ]
   },
@@ -4121,7 +4121,7 @@
    "individualKrw": -1392100000000,
    "kospi": 5284.58,
    "kospiPct": 1.21,
-   "usdKrw": 1327.7
+   "usdKrw": 1327.5
   }
  ],
  "crossCheck": [
@@ -4242,6 +4242,5 @@
   "예상 종료일은 \"최근 속도가 그대로 유지될 때\"의 산술 결과이며, 회사는 속도를 언제든 바꿀 수 있다.",
   "시장 전체 기타법인 순매수에는 두 회사 자사주 외 다른 법인 매매도 섞여 있어 자사주 체결과 다를 수 있다."
  ],
- "telegramSentAt": "2026-12-01T11:21:08.972Z",
- "telegramMessageId": 10956
+ "telegramSentAt": "2026-12-01T11:21:08.972Z"
 }
