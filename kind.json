@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-01T12:29:56.311Z",
+ "fetchedAt": "2026-12-03T13:19:33.916Z",
  "range": {
   "fromDecl": "2026-08-01",
   "fromTrade": "2026-08-20",
-  "to": "2026-12-01"
+  "to": "2026-12-03"
  },
  "decl": {
   "skhynix": {
@@ -11,9 +11,9 @@
    "periodStart": "2026-10-29",
    "periodEnd": "2027-01-28",
    "plannedShares": 14920000,
-   "acquiredShares": 8450000,
-   "progressPct": 56.64,
-   "acquiredAmountKrw": 10253825311000
+   "acquiredShares": 9850000,
+   "progressPct": 66.02,
+   "acquiredAmountKrw": 12104512349500
   },
   "samsung": {
    "declaredAt": "2026-08-21",
@@ -413,6 +413,18 @@
    },
    {
     "date": "2026-12-01",
+    "applied": 700000,
+    "executed": 700000,
+    "fillPct": 100
+   },
+   {
+    "date": "2026-12-02",
+    "applied": 700000,
+    "executed": 700000,
+    "fillPct": 100
+   },
+   {
+    "date": "2026-12-03",
     "applied": 700000,
     "executed": 700000,
     "fillPct": 100
@@ -921,6 +933,16 @@
     "date": "2026-12-01",
     "applied": 700000,
     "remaining": 6470000
+   },
+   {
+    "date": "2026-12-02",
+    "applied": 700000,
+    "remaining": 5770000
+   },
+   {
+    "date": "2026-12-03",
+    "applied": 700000,
+    "remaining": 5070000
    }
   ],
   "samsung": [
