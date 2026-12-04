@@ -1,35 +1,35 @@
 {
- "generatedAt": "2026-12-03T15:00:13.998Z",
- "asOf": "2026-12-03",
- "today": "2026-12-04",
+ "generatedAt": "2026-12-04T19:42:20.818Z",
+ "asOf": "2026-12-04",
+ "today": "2026-12-05",
  "investorStats": {
   "days": 60,
-  "from": "2026-09-07",
-  "to": "2026-12-03",
+  "from": "2026-09-08",
+  "to": "2026-12-04",
   "by": {
    "외국인": {
-    "corr": 0.73,
-    "buyDays": 22,
-    "upWhenBuy": 18,
-    "upPct": 82
+    "corr": 0.71,
+    "buyDays": 21,
+    "upWhenBuy": 17,
+    "upPct": 81
    },
    "기관": {
-    "corr": 0.14,
+    "corr": 0.06,
     "buyDays": 36,
-    "upWhenBuy": 21,
-    "upPct": 58
+    "upWhenBuy": 20,
+    "upPct": 56
    },
    "개인": {
-    "corr": -0.73,
+    "corr": -0.72,
     "buyDays": 28,
     "upWhenBuy": 2,
     "upPct": 7
    },
    "기타법인": {
-    "corr": 0.12,
+    "corr": 0.08,
     "buyDays": 60,
-    "upWhenBuy": 28,
-    "upPct": 47
+    "upWhenBuy": 27,
+    "upPct": 45
    }
   }
  },
@@ -40,9 +40,9 @@
     "title": "40조 · 자사주 취득 후 전량 소각",
     "planShares": 14920000,
     "planAmountKrw": 40004340000000,
-    "remainingShares": 5070000,
-    "remainingAmountKrw": 27899827650500,
-    "progressPct": 66.02,
+    "remainingShares": 4370000,
+    "remainingAmountKrw": 26963106323500,
+    "progressPct": 70.71,
     "end": "2027-01-28",
     "projectedEnd": "2026-12-15",
     "disclosure": "2026-08-19 주요사항보고서(자기주식취득결정)"
@@ -60,7 +60,7 @@
     "disclosure": "2026-08-21 주요사항보고서(자기주식취득결정)"
    }
   ],
-  "confirmedTotalRemainingKrw": 27899827750750,
+  "confirmedTotalRemainingKrw": 26963106423750,
   "pipeline": [
    {
     "company": "삼성전자",
@@ -113,26 +113,26 @@
   "calendar": [
    {
     "date": "2026-12-15",
-    "label": "SK하이닉스 자사주 수량 소진 예상 (현재 속도, 8거래일 후)",
-    "why": "이 날 이후 하루 약 0.84조의 고정 매수가 사라짐",
+    "label": "SK하이닉스 자사주 수량 소진 예상 (현재 속도, 7거래일 후)",
+    "why": "이 날 이후 하루 약 0.89조의 고정 매수가 사라짐",
     "dynamic": true,
-    "dDay": 11
+    "dDay": 10
    },
    {
     "date": "2027-01-29",
     "label": "삼성전자 이사회 — 추가 주주환원 60~80조 결정 (예정, 1월)",
     "why": "자사주 매입으로 정해지면 새 기타법인 매수 시작",
-    "dDay": 56
+    "dDay": 55
    },
    {
     "date": "2027-02-13",
     "label": "삼성·SK 성과급 지급 시기 (예상, 1~2월)",
     "why": "세금 원천징수분 달러→원화 환전, 지급된 자사주 중 즉시 매도 가능 물량 출회",
-    "dDay": 71
+    "dDay": 70
    }
   ]
  },
- "kindFetchedAt": "2026-12-03T15:00:12.160Z",
+ "kindFetchedAt": "2026-12-04T19:42:18.737Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -147,16 +147,16 @@
    "planAmountKrw": 40004340000000,
    "start": "2026-10-29",
    "end": "2027-01-28",
-   "asOf": "2026-12-03",
-   "acquiredShares": 9850000,
-   "acquiredAmountKrw": 12104512349500,
-   "progressPct": 66.02,
-   "progressAmountPct": 30.26,
-   "remainingShares": 5070000,
-   "remainingAmountKrw": 27899827650500,
-   "avgPricePaid": 1228885,
-   "lastClose": 1332000,
-   "foreignHoldPct": 49.57,
+   "asOf": "2026-12-04",
+   "acquiredShares": 10550000,
+   "acquiredAmountKrw": 13041233676500,
+   "progressPct": 70.71,
+   "progressAmountPct": 32.6,
+   "remainingShares": 4370000,
+   "remainingAmountKrw": 26963106323500,
+   "avgPricePaid": 1236136,
+   "lastClose": 1268000,
+   "foreignHoldPct": 49.5,
    "daily": [
     {
      "date": "2026-08-20",
@@ -307,12 +307,12 @@
      "applied": 650000,
      "executed": 650000,
      "fillPct": 100,
-     "close": 1783000,
-     "estAmountKrw": 1158950000000,
+     "close": null,
+     "estAmountKrw": null,
      "remainingAfter": 15620000,
-     "foreign": 772036,
-     "institution": 365719,
-     "individual": -1771800
+     "foreign": null,
+     "institution": null,
+     "individual": null
     },
     {
      "date": "2026-09-08",
@@ -961,35 +961,47 @@
      "foreign": -57738,
      "institution": -48285,
      "individual": -573584
+    },
+    {
+     "date": "2026-12-04",
+     "applied": 700000,
+     "executed": 700000,
+     "fillPct": 100,
+     "close": 1268000,
+     "estAmountKrw": 887600000000,
+     "remainingAfter": 4370000,
+     "foreign": -620930,
+     "institution": 57172,
+     "individual": -130633
     }
    ],
    "pace": {
     "lastDayShares": 700000,
-    "avg5Shares": 630000,
-    "avgAllShares": 500645.85074626864,
-    "tradingDaysDone": 67,
-    "lastDayEstKrw": 932400000000,
-    "avg5EstKrw": 839160000000,
-    "requiredSharesPerDay": 133421.05263157896,
-    "speedRatio": 4.72189349112426,
+    "avg5Shares": 700000,
+    "avgAllShares": 503577.5294117647,
+    "tradingDaysDone": 68,
+    "lastDayEstKrw": 887600000000,
+    "avg5EstKrw": 887600000000,
+    "requiredSharesPerDay": 118108.1081081081,
+    "speedRatio": 5.926773455377575,
     "promisedSharesPerDay": 135636.36363636365,
-    "speedVsPromised": 4.644772117962466
+    "speedVsPromised": 5.160857908847184
    },
    "projection": {
     "officialEnd": "2027-01-28",
-    "tradingDaysToOfficialEnd": 38,
+    "tradingDaysToOfficialEnd": 37,
     "totalPlanTradingDays": 110,
     "bySharesAtLastPace": {
-     "tradingDays": 8,
+     "tradingDays": 7,
      "date": "2026-12-15"
     },
     "bySharesAtAvg5": {
-     "tradingDays": 9,
-     "date": "2026-12-16"
+     "tradingDays": 7,
+     "date": "2026-12-15"
     },
     "byAmountAtLastPace": {
-     "tradingDays": 30,
-     "date": "2027-01-18"
+     "tradingDays": 31,
+     "date": "2027-01-20"
     }
    },
    "nextApplication": null,
@@ -1016,8 +1028,8 @@
    "remainingShares": -3570337,
    "remainingAmountKrw": 100250,
    "avgPricePaid": 263823,
-   "lastClose": 200000,
-   "foreignHoldPct": 46.08,
+   "lastClose": 190900,
+   "foreignHoldPct": 46.03,
    "daily": [
     {
      "date": "2026-08-24",
@@ -1144,12 +1156,12 @@
      "applied": 2000000,
      "executed": 2000000,
      "fillPct": 100,
-     "close": 270000,
-     "estAmountKrw": 540000000000,
+     "close": null,
+     "estAmountKrw": null,
      "remainingAfter": 31485968,
-     "foreign": 3246247,
-     "institution": 4568427,
-     "individual": -9648846
+     "foreign": null,
+     "institution": null,
+     "individual": null
     },
     {
      "date": "2026-09-08",
@@ -1373,8 +1385,8 @@
     "avg5Shares": 1811261,
     "avgAllShares": 1960562.2413793104,
     "tradingDaysDone": 29,
-    "lastDayEstKrw": 211261000000,
-    "avg5EstKrw": 362252200000,
+    "lastDayEstKrw": 201648624500,
+    "avg5EstKrw": 345769724900,
     "requiredSharesPerDay": -111573.03125,
     "speedRatio": -16.23386027705508,
     "promisedSharesPerDay": 873540.4590163934,
@@ -2665,15 +2677,24 @@
     "privateEquity": -51,
     "otherCorp": 9365,
     "otherForeign": -52
+   },
+   {
+    "date": "2026-12-04",
+    "institution": 5657,
+    "individual": -5069,
+    "foreign": -10103,
+    "finInvest": 7954,
+    "insurance": -388,
+    "trust": -3619,
+    "bank": 26,
+    "otherFin": 79,
+    "pension": 2570,
+    "privateEquity": -964,
+    "otherCorp": 9515,
+    "otherForeign": -292
    }
   ],
   "kospi": [
-   {
-    "date": "2026-09-07",
-    "close": 6995.39,
-    "change": 308.18,
-    "changePct": 4.61
-   },
    {
     "date": "2026-09-08",
     "close": 6954.52,
@@ -3027,16 +3048,17 @@
     "close": 5518.27,
     "change": 169.41,
     "changePct": 3.17
+   },
+   {
+    "date": "2026-12-04",
+    "close": 5241.55,
+    "change": -276.72,
+    "changePct": -5.01
    }
   ],
   "fx": {
    "source": "다음금융 매매기준율",
    "rows": [
-    {
-     "date": "2026-09-07",
-     "rate": 1346,
-     "change": -3.5
-    },
     {
      "date": "2026-09-08",
      "rate": 1341.5,
@@ -3329,8 +3351,13 @@
     },
     {
      "date": "2026-12-03",
-     "rate": 1320.5,
-     "change": -7
+     "rate": 1321,
+     "change": -6.5
+    },
+    {
+     "date": "2026-12-04",
+     "rate": 1319.2,
+     "change": -1.8
     }
    ]
   },
@@ -3485,13 +3512,13 @@
    "date": "2026-09-07",
    "provisional": false,
    "otherCorpKrw": 1635200000000,
-   "buybackEstKrw": 1698950000000,
+   "buybackEstKrw": 0,
    "foreignKrw": 2553200000000,
    "institutionKrw": 2649100000000,
    "individualKrw": -6837400000000,
-   "kospi": 6995.39,
-   "kospiPct": 4.61,
-   "usdKrw": 1346
+   "kospi": null,
+   "kospiPct": null,
+   "usdKrw": null
   },
   {
    "date": "2026-09-08",
@@ -4199,7 +4226,19 @@
    "individualKrw": -2275100000000,
    "kospi": 5518.27,
    "kospiPct": 3.17,
-   "usdKrw": 1320.5
+   "usdKrw": 1321
+  },
+  {
+   "date": "2026-12-04",
+   "provisional": false,
+   "otherCorpKrw": 951500000000,
+   "buybackEstKrw": 887600000000,
+   "foreignKrw": -1010300000000,
+   "institutionKrw": 565700000000,
+   "individualKrw": -506900000000,
+   "kospi": 5241.55,
+   "kospiPct": -5.01,
+   "usdKrw": 1319.2
   }
  ],
  "crossCheck": [
@@ -4241,7 +4280,7 @@
   },
   {
    "claim": "8월 20일 이후 기타법인 하루 평균 약 1.5조 순매수",
-   "actual": "72거래일 평균 +0.91조",
+   "actual": "73거래일 평균 +0.92조",
    "verdict": "불일치",
    "source": "KRX 투자자별 매매동향(다음 중계)"
   },
@@ -4253,13 +4292,13 @@
   },
   {
    "claim": "현재 속도 유지 시 SK하이닉스 10월 15일경 소진",
-   "actual": "KIND 잔여 5,070,000주 ÷ 일 700,000주 = 8거래일 → 2026-12-15",
+   "actual": "KIND 잔여 4,370,000주 ÷ 일 700,000주 = 7거래일 → 2026-12-15",
    "verdict": "차이 있음",
    "source": "KIND 신고·신청·체결내역"
   },
   {
    "claim": "SK하이닉스 매입 속도가 약속(균등 매입) 대비 약 2배",
-   "actual": "최근 5일 평균 630,000주/일 vs 균등 135,636주/일 = 4.64배",
+   "actual": "최근 5일 평균 700,000주/일 vs 균등 135,636주/일 = 5.16배",
    "verdict": "일치(빠름)",
    "source": "KIND 체결내역 · 거래일 계산"
   },
