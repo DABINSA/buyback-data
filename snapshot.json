@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:21:33.444Z",
+ "generatedAt": "2026-12-08T23:29:47.313Z",
  "asOf": "2026-12-08",
  "today": "2026-12-09",
  "investorStats": {
@@ -132,7 +132,7 @@
    }
   ]
  },
- "kindFetchedAt": "2026-12-08T22:21:31.487Z",
+ "kindFetchedAt": "2026-12-08T23:29:45.856Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -1053,7 +1053,7 @@
    "remainingAmountKrw": 100250,
    "avgPricePaid": 263823,
    "lastClose": 186200,
-   "foreignHoldPct": 45.98,
+   "foreignHoldPct": 45.99,
    "daily": [
     {
      "date": "2026-08-24",
@@ -3114,11 +3114,6 @@
    "source": "다음금융 매매기준율",
    "rows": [
     {
-     "date": "2026-09-10",
-     "rate": 1351,
-     "change": 10.5
-    },
-    {
      "date": "2026-09-11",
      "rate": 1345,
      "change": -6
@@ -3410,8 +3405,13 @@
     },
     {
      "date": "2026-12-08",
-     "rate": 1319,
-     "change": 6
+     "rate": 1320,
+     "change": 7
+    },
+    {
+     "date": "2026-12-09",
+     "rate": 1320,
+     "change": 0
     }
    ]
   },
@@ -3608,7 +3608,7 @@
    "individualKrw": 380200000000,
    "kospi": 7033.92,
    "kospiPct": -0.25,
-   "usdKrw": 1351
+   "usdKrw": null
   },
   {
    "date": "2026-09-11",
@@ -4316,7 +4316,7 @@
    "individualKrw": -152300000000,
    "kospi": 5328.41,
    "kospiPct": 2,
-   "usdKrw": 1319
+   "usdKrw": 1320
   }
  ],
  "crossCheck": [
