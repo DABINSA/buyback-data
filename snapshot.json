@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T04:22:25.873Z",
+ "generatedAt": "2026-12-11T05:48:33.236Z",
  "asOf": "2026-12-10",
  "today": "2026-12-11",
  "investorStats": {
@@ -132,7 +132,7 @@
    }
   ]
  },
- "kindFetchedAt": "2026-12-11T04:22:24.477Z",
+ "kindFetchedAt": "2026-12-11T05:48:31.628Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -2803,18 +2803,18 @@
    },
    {
     "date": "2026-12-11",
-    "institution": -4983,
-    "individual": 17990,
-    "foreign": -19558,
-    "finInvest": -5740,
-    "insurance": 372,
-    "trust": 182,
-    "bank": -7,
-    "otherFin": 35,
-    "pension": 1482,
-    "privateEquity": -1309,
-    "otherCorp": 6552,
-    "otherForeign": 60
+    "institution": -5389,
+    "individual": 20200,
+    "foreign": -23307,
+    "finInvest": -6185,
+    "insurance": 330,
+    "trust": 81,
+    "bank": -2,
+    "otherFin": 96,
+    "pension": 2175,
+    "privateEquity": -1884,
+    "otherCorp": 8496,
+    "otherForeign": 66
    }
   ],
   "kospi": [
@@ -3174,9 +3174,9 @@
    },
    {
     "date": "2026-12-11",
-    "close": 5110.82,
-    "change": -240.27,
-    "changePct": -4.49
+    "close": 5086.03,
+    "change": -265.06,
+    "changePct": -4.95
    }
   ],
   "fx": {
@@ -3479,8 +3479,8 @@
     },
     {
      "date": "2026-12-11",
-     "rate": 1331.8,
-     "change": 0.3
+     "rate": 1330.9,
+     "change": -0.6
     }
    ]
   },
@@ -4414,14 +4414,14 @@
   {
    "date": "2026-12-11",
    "provisional": true,
-   "otherCorpKrw": 655200000000,
+   "otherCorpKrw": 849600000000,
    "buybackEstKrw": null,
-   "foreignKrw": -1955800000000,
-   "institutionKrw": -498300000000,
-   "individualKrw": 1799000000000,
-   "kospi": 5110.82,
-   "kospiPct": -4.49,
-   "usdKrw": 1331.8
+   "foreignKrw": -2330700000000,
+   "institutionKrw": -538900000000,
+   "individualKrw": 2020000000000,
+   "kospi": 5086.03,
+   "kospiPct": -4.95,
+   "usdKrw": 1330.9
   }
  ],
  "crossCheck": [
@@ -4463,7 +4463,7 @@
   },
   {
    "claim": "8월 20일 이후 기타법인 하루 평균 약 1.5조 순매수",
-   "actual": "78거래일 평균 +0.91조",
+   "actual": "78거래일 평균 +0.92조",
    "verdict": "불일치",
    "source": "KRX 투자자별 매매동향(다음 중계)"
   },
