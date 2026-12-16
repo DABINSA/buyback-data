@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:01:00.938Z",
+ "generatedAt": "2026-12-16T05:53:33.044Z",
  "asOf": "2026-12-15",
  "today": "2026-12-16",
  "investorStats": {
@@ -125,7 +125,7 @@
    }
   ]
  },
- "kindFetchedAt": "2026-12-16T05:00:59.464Z",
+ "kindFetchedAt": "2026-12-16T05:53:31.501Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -2877,18 +2877,18 @@
    },
    {
     "date": "2026-12-16",
-    "institution": 1835,
-    "individual": -2132,
-    "foreign": -8607,
-    "finInvest": 2185,
-    "insurance": 46,
-    "trust": -231,
-    "bank": -22,
-    "otherFin": 41,
-    "pension": -730,
-    "privateEquity": 545,
-    "otherCorp": 8903,
-    "otherForeign": -3
+    "institution": 2214,
+    "individual": -2759,
+    "foreign": -8733,
+    "finInvest": 2892,
+    "insurance": -152,
+    "trust": -262,
+    "bank": -20,
+    "otherFin": 74,
+    "pension": -832,
+    "privateEquity": 513,
+    "otherCorp": 9278,
+    "otherForeign": -10
    }
   ],
   "kospi": [
@@ -3248,9 +3248,9 @@
    },
    {
     "date": "2026-12-16",
-    "close": 5056.94,
-    "change": 46.9,
-    "changePct": 0.94
+    "close": 5030.62,
+    "change": 20.58,
+    "changePct": 0.41
    }
   ],
   "fx": {
@@ -3553,8 +3553,8 @@
     },
     {
      "date": "2026-12-16",
-     "rate": 1348.8,
-     "change": 7.8
+     "rate": 1350.7,
+     "change": 9.7
     }
    ]
   },
@@ -4524,14 +4524,14 @@
   {
    "date": "2026-12-16",
    "provisional": true,
-   "otherCorpKrw": 890300000000,
+   "otherCorpKrw": 927800000000,
    "buybackEstKrw": null,
-   "foreignKrw": -860700000000,
-   "institutionKrw": 183500000000,
-   "individualKrw": -213200000000,
-   "kospi": 5056.94,
-   "kospiPct": 0.94,
-   "usdKrw": 1348.8
+   "foreignKrw": -873300000000,
+   "institutionKrw": 221400000000,
+   "individualKrw": -275900000000,
+   "kospi": 5030.62,
+   "kospiPct": 0.41,
+   "usdKrw": 1350.7
   }
  ],
  "crossCheck": [
