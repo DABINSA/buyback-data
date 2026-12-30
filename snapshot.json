@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:25:33.749Z",
+ "generatedAt": "2026-12-30T19:27:05.310Z",
  "asOf": "2026-12-16",
  "today": "2026-12-31",
  "investorStats": {
@@ -125,7 +125,7 @@
    }
   ]
  },
- "kindFetchedAt": "2026-12-30T18:25:32.163Z",
+ "kindFetchedAt": "2026-12-30T19:27:03.658Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -3700,8 +3700,8 @@
     },
     {
      "date": "2026-12-30",
-     "rate": 1335.6,
-     "change": 3.6
+     "rate": 1336,
+     "change": 4
     }
    ]
   },
@@ -4786,7 +4786,7 @@
    "individualKrw": 1149000000000,
    "kospi": 5177.8,
    "kospiPct": -1.16,
-   "usdKrw": 1335.6
+   "usdKrw": 1336
   }
  ],
  "crossCheck": [
