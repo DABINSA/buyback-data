@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T19:27:05.310Z",
+ "generatedAt": "2026-12-31T18:41:15.502Z",
  "asOf": "2026-12-16",
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "investorStats": {
   "days": 51,
   "from": "2026-10-06",
@@ -115,17 +115,17 @@
     "date": "2027-01-29",
     "label": "삼성전자 이사회 — 추가 주주환원 60~80조 결정 (예정, 1월)",
     "why": "자사주 매입으로 정해지면 새 기타법인 매수 시작",
-    "dDay": 29
+    "dDay": 28
    },
    {
     "date": "2027-02-13",
     "label": "삼성·SK 성과급 지급 시기 (예상, 1~2월)",
     "why": "세금 원천징수분 달러→원화 환전, 지급된 자사주 중 즉시 매도 가능 물량 출회",
-    "dDay": 44
+    "dDay": 43
    }
   ]
  },
- "kindFetchedAt": "2026-12-30T19:27:03.658Z",
+ "kindFetchedAt": "2026-12-31T18:41:13.494Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
@@ -3404,11 +3404,6 @@
    "source": "다음금융 매매기준율",
    "rows": [
     {
-     "date": "2026-10-06",
-     "rate": 1340,
-     "change": -2.5
-    },
-    {
      "date": "2026-10-07",
      "rate": 1341,
      "change": 1
@@ -3700,8 +3695,13 @@
     },
     {
      "date": "2026-12-30",
-     "rate": 1336,
-     "change": 4
+     "rate": 1337,
+     "change": 5
+    },
+    {
+     "date": "2026-12-31",
+     "rate": 1331,
+     "change": -6
     }
    ]
   },
@@ -4078,7 +4078,7 @@
    "individualKrw": 744100000000,
    "kospi": 6941.39,
    "kospiPct": -0.89,
-   "usdKrw": 1340
+   "usdKrw": null
   },
   {
    "date": "2026-10-07",
@@ -4786,7 +4786,7 @@
    "individualKrw": 1149000000000,
    "kospi": 5177.8,
    "kospiPct": -1.16,
-   "usdKrw": 1336
+   "usdKrw": 1337
   }
  ],
  "crossCheck": [
