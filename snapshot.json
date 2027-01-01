@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:50:36.237Z",
+ "generatedAt": "2027-01-01T19:46:02.070Z",
  "asOf": "2026-12-16",
  "today": "2027-01-02",
  "investorStats": {
@@ -125,7 +125,7 @@
    }
   ]
  },
- "kindFetchedAt": "2027-01-01T18:50:34.234Z",
+ "kindFetchedAt": "2027-01-01T19:46:00.350Z",
  "kindSource": "file",
  "kindLiveError": null,
  "kindUrlMeta": null,
